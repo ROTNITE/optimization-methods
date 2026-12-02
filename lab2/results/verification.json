@@ -1,0 +1,64 @@
+{
+  "base": {
+    "pass": true,
+    "tolerance": 1e-07,
+    "objective_recomputed": 608.0,
+    "residuals": {
+      "nonnegative": 0.0,
+      "capacity": 0.0,
+      "supply": 0.0,
+      "demand_balance": 0.0,
+      "objective_abs_error": 0.0
+    }
+  },
+  "congestion": {
+    "pass": true,
+    "tolerance": 1e-07,
+    "objective_recomputed": 643.0,
+    "residuals": {
+      "nonnegative": 0.0,
+      "capacity": 0.0,
+      "supply": 0.0,
+      "demand_balance": 0.0,
+      "objective_abs_error": 0.0
+    }
+  },
+  "arc_failure": {
+    "pass": true,
+    "tolerance": 1e-07,
+    "objective_recomputed": 709.0,
+    "residuals": {
+      "nonnegative": 0.0,
+      "capacity": 0.0,
+      "supply": 0.0,
+      "demand_balance": 0.0,
+      "objective_abs_error": 0.0
+    }
+  },
+  "dual": {
+    "pass": true,
+    "tolerance": 1e-07,
+    "objective_recomputed": 608.0,
+    "residuals": {
+      "dual_supply_sign": 0.0,
+      "dual_upper_sign": 0.0,
+      "dual_feasibility": 0.0,
+      "comp_supply": 0.0,
+      "comp_capacity": 0.0,
+      "comp_arc": 0.0,
+      "objective_abs_error": 0.0
+    }
+  },
+  "integer": {
+    "pass": true,
+    "tolerance": 1e-07,
+    "objective_recomputed": 608.0,
+    "residuals": {
+      "nonnegative": 0.0,
+      "capacity": 0.0,
+      "supply": 0.0,
+      "demand_balance": 0.0,
+      "objective_abs_error": 0.0
+    }
+  }
+}

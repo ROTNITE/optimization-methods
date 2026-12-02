@@ -1,0 +1,223 @@
+{
+  "cases": {
+    "base": {
+      "solver": {
+        "status": "optimal",
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "seconds": 0.0015923969999676046,
+        "objective": -1832.3333333333335,
+        "iterations": 6,
+        "mip_gap": 0.0,
+        "nodes": 0,
+        "dual_bound": 0.0
+      },
+      "x": [
+        0.0,
+        10.666666666666666,
+        15.666666666666666,
+        0.0,
+        9.166666666666671
+      ],
+      "resource_limits": [
+        160.0,
+        150.0,
+        155.0,
+        100.0
+      ],
+      "resource_used": [
+        160.0,
+        129.00000000000003,
+        155.0,
+        100.00000000000001
+      ],
+      "dual": [
+        0.6666666666666643,
+        0.0,
+        5.8,
+        8.266666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reduced_cost": [
+        -4.199999999999989,
+        7.105427357601002e-15,
+        1.4210854715202004e-14,
+        -9.066666666666656,
+        0.0
+      ]
+    },
+    "deficit": {
+      "solver": {
+        "status": "optimal",
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "seconds": 0.0014928409998447023,
+        "objective": -1667.0,
+        "iterations": 6,
+        "mip_gap": 0.0,
+        "nodes": 0,
+        "dual_bound": 0.0
+      },
+      "x": [
+        0.0,
+        12.0,
+        17.0,
+        0.0,
+        2.5
+      ],
+      "resource_limits": [
+        160.0,
+        150.0,
+        155.0,
+        80.0
+      ],
+      "resource_used": [
+        160.0,
+        97.0,
+        155.0,
+        80.0
+      ],
+      "dual": [
+        0.6666666666666643,
+        0.0,
+        5.8,
+        8.266666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reduced_cost": [
+        -4.199999999999989,
+        7.105427357601002e-15,
+        1.4210854715202004e-14,
+        -9.066666666666656,
+        0.0
+      ]
+    },
+    "stress": {
+      "solver": {
+        "status": "optimal",
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "seconds": 0.0015645739999854413,
+        "objective": -1310.3999999999996,
+        "iterations": 3,
+        "mip_gap": 0.0,
+        "nodes": 0,
+        "dual_bound": 0.0
+      },
+      "x": [
+        0.0,
+        0.0,
+        18.8,
+        0.0,
+        5.599999999999994
+      ],
+      "resource_limits": [
+        160.0,
+        150.0,
+        124.0,
+        60.0
+      ],
+      "resource_used": [
+        142.79999999999998,
+        71.19999999999996,
+        124.0,
+        59.99999999999998
+      ],
+      "dual": [
+        0.0,
+        0.0,
+        6.600000000000001,
+        8.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reduced_cost": [
+        -5.400000000000006,
+        -1.0,
+        -7.105427357601002e-15,
+        -7.799999999999997,
+        0.0
+      ]
+    },
+    "marginal_plus_one": {
+      "solver": {
+        "status": "optimal",
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "seconds": 0.0017082440001559007,
+        "objective": -1840.5999999999997,
+        "iterations": 6,
+        "mip_gap": 0.0,
+        "nodes": 0,
+        "dual_bound": 0.0
+      },
+      "x": [
+        0.0,
+        10.6,
+        15.6,
+        0.0,
+        9.499999999999993
+      ],
+      "resource_limits": [
+        160.0,
+        150.0,
+        155.0,
+        101.0
+      ],
+      "resource_used": [
+        160.0,
+        130.59999999999997,
+        155.0,
+        100.99999999999997
+      ],
+      "dual": [
+        0.6666666666666643,
+        0.0,
+        5.8,
+        8.266666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reduced_cost": [
+        -4.199999999999989,
+        7.105427357601002e-15,
+        1.4210854715202004e-14,
+        -9.066666666666656,
+        0.0
+      ]
+    }
+  },
+  "critical_resource": 3,
+  "second_resource": 2,
+  "dual_solver": {
+    "status": "optimal",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.0021388019999903918,
+    "objective": 1832.3333333333335,
+    "iterations": 5,
+    "mip_gap": 0.0,
+    "nodes": 0,
+    "dual_bound": 0.0
+  },
+  "dual_solution": [
+    0.6666666666666703,
+    0.0,
+    5.799999999999996,
+    8.266666666666667,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

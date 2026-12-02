@@ -1,0 +1,562 @@
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Platform Linux-6.18.64-x86_64-with-glibc2.41
+
+==== base preliminary ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0800000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0800000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== base ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0800000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0800000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== congestion ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [6e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+          9     6.4300000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 9
+Objective value     :  6.4300000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== arc_failure ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 23 cols, 46 nonzeros  0s
+10 rows, 23 cols, 46 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 23(-1); elements 46(-2)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+          9     7.0900000000e+02 Pr: 0(0) 0s
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 9
+Objective value     :  7.0900000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== demand_plus20 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(108) 0s
+         10     8.2221290019e+02 0s
+Model status        : Infeasible
+Simplex   iterations: 10
+Objective value     :  8.2220000000e+02
+Relative P-D gap    :  1.5689849722e-05
+HiGHS run time      :          0.00
+
+==== stress ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 2e+01]
+Presolving model
+10 rows, 23 cols, 46 nonzeros  0s
+10 rows, 23 cols, 46 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 23(-1); elements 46(-2)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(108) 0s
+          9     9.6391518999e+02 0s
+Model status        : Infeasible
+Simplex   iterations: 9
+Objective value     :  9.6390000000e+02
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,2 delta=-1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+          9     6.1300000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 9
+Objective value     :  6.1300000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,2 delta=-0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0805000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0805000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,2 delta=0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         11     6.0800000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 11
+Objective value     :  6.0800000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,2 delta=1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         11     6.0800000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 11
+Objective value     :  6.0800000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,5 delta=-1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.1400000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.1400000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,5 delta=-0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0806000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0806000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,5 delta=0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         11     6.0799000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 11
+Objective value     :  6.0799000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 2,5 delta=1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         11     6.0700000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 11
+Objective value     :  6.0700000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 3,6 delta=-1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+          9     6.1900000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 9
+Objective value     :  6.1900000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 3,6 delta=-0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0811000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0811000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 3,6 delta=0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0789000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0789000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 3,6 delta=1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     5.9700000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  5.9700000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 4,1 delta=-1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+          9     6.1000000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 9
+Objective value     :  6.1000000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 4,1 delta=-0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0802000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0802000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 4,1 delta=0.01 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0798000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0798000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== capacity sensitivity 4,1 delta=1 ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Presolve : Reductions: rows 10(-0); columns 24(-0); elements 48(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 6(90) 0s
+         10     6.0600000000e+02 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 10
+Objective value     :  6.0600000000e+02
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+
+==== extra integer transportation ====
+
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 1e+00]
+  Cost   [3e+00, 2e+01]
+  Bound  [8e+00, 2e+01]
+  RHS    [1e+01, 3e+01]
+Presolving model
+10 rows, 24 cols, 48 nonzeros  0s
+10 rows, 24 cols, 48 nonzeros  0s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   10 rows
+   24 cols (0 binary, 24 integer, 0 implied int., 0 continuous)
+   48 nonzeros
+MIP-Timing:      0.0003 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+ T       0       0         0   0.00%   0               608              100.00%        0      0      0        10     0.0s
+         1       0         1 100.00%   608             608                0.00%        0      0      0        10     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      608
+  Dual bound        608
+  Gap               0%
+  P-D integral      1.02519989014e-05
+  Solution status   feasible
+                    608 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     10 (total)
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+PASS lab2

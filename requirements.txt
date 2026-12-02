@@ -1,0 +1,7 @@
+# Tested with Python 3.13.5; SciPy includes HiGHS 1.8.0 (see solver.log).
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+networkx==3.6.1
+reportlab==4.4.9
+Pillow==12.3.0

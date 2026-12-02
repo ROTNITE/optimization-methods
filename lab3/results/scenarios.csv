@@ -1,0 +1,4 @@
+﻿scenario,capacity_total,demand_total,lp_objective,milp_objective,gap_pct,branch_gap,status,open
+base,203.0,89.0,552.1793918918919,589.0,6.251376588812921,0.0,optimal,С2;С3;С4
+deficit,160.0,89.0,624.3287499999999,686.9999999999999,9.122452692867538,0.0,optimal,С1;С2;С3;С4
+stress,128.0,110.0,794.8571428571429,893.0,10.99024156135018,0.0,optimal,С1;С2;С3;С4;С5

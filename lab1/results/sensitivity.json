@@ -1,0 +1,79 @@
+{
+  "resource": 3,
+  "delta_min": -27.50000000000002,
+  "delta_max": 13.124999999999984,
+  "dx_db": [
+    -5.551115123125783e-17,
+    -0.06666666666666658,
+    -0.06666666666666665,
+    1.0092936587501437e-17,
+    0.33333333333333326
+  ],
+  "active_rows": [
+    0,
+    2,
+    3,
+    9,
+    12
+  ],
+  "absolute_min": 72.49999999999997,
+  "absolute_max": 113.12499999999999,
+  "experiments": [
+    {
+      "delta_hours": -28.50000000000002,
+      "hours": 71.49999999999997,
+      "actual_profit": 1593.933333333333,
+      "predicted_profit": 1596.7333333333333,
+      "in_basis_range": false,
+      "error": -2.8000000000004093
+    },
+    {
+      "delta_hours": -27.50000000000002,
+      "hours": 72.49999999999997,
+      "actual_profit": 1604.9999999999995,
+      "predicted_profit": 1605.0,
+      "in_basis_range": true,
+      "error": -4.547473508864641e-13
+    },
+    {
+      "delta_hours": -13.75000000000001,
+      "hours": 86.24999999999999,
+      "actual_profit": 1718.6666666666665,
+      "predicted_profit": 1718.6666666666667,
+      "in_basis_range": true,
+      "error": -2.2737367544323206e-13
+    },
+    {
+      "delta_hours": 0,
+      "hours": 100.0,
+      "actual_profit": 1832.3333333333335,
+      "predicted_profit": 1832.3333333333335,
+      "in_basis_range": true,
+      "error": 0.0
+    },
+    {
+      "delta_hours": 6.562499999999992,
+      "hours": 106.56249999999999,
+      "actual_profit": 1886.5833333333335,
+      "predicted_profit": 1886.5833333333335,
+      "in_basis_range": true,
+      "error": 0.0
+    },
+    {
+      "delta_hours": 13.124999999999984,
+      "hours": 113.12499999999999,
+      "actual_profit": 1940.833333333333,
+      "predicted_profit": 1940.8333333333333,
+      "in_basis_range": true,
+      "error": -2.2737367544323206e-13
+    },
+    {
+      "delta_hours": 14.124999999999984,
+      "hours": 114.12499999999999,
+      "actual_profit": 1943.0555555555554,
+      "predicted_profit": 1949.1000000000001,
+      "in_basis_range": false,
+      "error": -6.044444444444707
+    }
+  ]
+}
